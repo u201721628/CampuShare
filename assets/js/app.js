@@ -1967,6 +1967,7 @@
     $("#logout-link").addEventListener("click", function () {
       try {
         sessionStorage.removeItem("campushare.email");
+        sessionStorage.removeItem("campushare.lastActivity");
       } catch (error) {
         // ignore
       }
