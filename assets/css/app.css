@@ -2078,18 +2078,22 @@
 
 .deal__status--ok {
   color: var(--color-success);
+  filter: brightness(0.6);
 }
 
 .deal__status--warn {
   color: var(--color-warning-text);
+  filter: brightness(0.6);
 }
 
 .deal__status--danger {
   color: var(--color-error);
+  filter: brightness(0.6);
 }
 
 .deal__status--info {
   color: var(--color-primary);
+  filter: brightness(0.6);
 }
 
 .deal__actions {
