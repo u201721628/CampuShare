@@ -6,6 +6,8 @@
   <meta name="description" content="Demo funcional de CampuShare: catálogo, publicación, préstamos y chat entre estudiantes.">
   <title>Demo CampuShare | Catálogo de materiales</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <!-- Session guard: must run before the page is painted -->
+  <script src="assets/js/session.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
@@ -501,6 +503,20 @@
         <button class="btn btn--danger" type="submit" id="confirm-ok">Confirmar</button>
       </div>
     </form>
+  </dialog>
+
+  <!-- Inactivity warning (session closes automatically) -->
+  <dialog class="modal modal--small" id="session-dialog" aria-labelledby="session-title" aria-describedby="session-text">
+    <div class="modal__header">
+      <h2 class="modal__title" id="session-title">¿Sigues ahí?</h2>
+    </div>
+    <div class="modal__body">
+      <p id="session-text">Por seguridad, tu sesión se cerrará en <strong id="session-countdown">60</strong> segundos por inactividad.</p>
+    </div>
+    <div class="modal__footer">
+      <button class="btn btn--secondary" type="button" id="session-logout">Cerrar sesión</button>
+      <button class="btn btn--primary" type="button" id="session-keep">Seguir conectado</button>
+    </div>
   </dialog>
 
   <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>

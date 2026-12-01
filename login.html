@@ -50,6 +50,11 @@
         <h2 class="login-form__title" id="login-title">Inicia sesión</h2>
         <p class="login-form__lead">Usa tu correo institucional. No necesitas crear otra cuenta.</p>
 
+        <div class="notice" id="login-alert" role="alert" hidden>
+          <svg class="icon notice__icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+          <p id="login-alert-text"></p>
+        </div>
+
         <div class="field" id="email-field">
           <label class="field__label" for="email">Correo institucional</label>
           <div class="field__control">
@@ -88,7 +93,7 @@
         </div>
 
         <p class="login-form__demo">
-          <strong>Modo demo:</strong> no hay registro real. Usa cualquier correo que termine en <code>.edu.pe</code> y una contraseña de 6 caracteres o más.
+          <strong>Modo demo:</strong> no hay registro real. Usa cualquier correo que termine en <code>.edu.pe</code> y una contraseña de 6 caracteres o más. Por seguridad, tras 3 intentos fallidos el ingreso se bloquea 1 minuto y la sesión se cierra tras 5 minutos de inactividad.
         </p>
         <p class="login-form__legal"><a href="index.html#legal">Términos de uso</a> · <a href="index.html#legal">Política de privacidad</a></p>
       </form>
