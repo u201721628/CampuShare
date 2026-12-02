@@ -68,8 +68,11 @@
     const available = material.status === "available";
     const owner = data.users[material.ownerId];
     return (
-      '<li class="material-card">' +
-        '<div class="material-card__media"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></div>' +
+      '<div class="material-card__media">' +
+        (material.photo
+          ? '<img src="' + escapeHtml(material.photo) + '" alt="Foto de ' + escapeHtml(material.title) + '">'
+          : '<svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>') +
+      '</div>' +
         '<div class="material-card__body">' +
           '<div class="material-card__top">' +
             '<span class="badge ' + (available ? "badge--ok" : "badge--warn") + '">' + data.statusLabel[material.status] + "</span>" +
