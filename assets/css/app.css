@@ -2887,21 +2887,6 @@
   }
 }
 
-
-/* Uniform material thumbnails */
-.deal__thumb,
-.pub-item__thumb {
-  overflow: hidden;
-}
-
-.deal__thumb img,
-.pub-item__thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-
 /* Uniform material thumbnails */
 .deal__thumb,
 .pub-item__thumb {
