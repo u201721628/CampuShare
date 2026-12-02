@@ -259,12 +259,12 @@ button {
 }
 
 .btn--primary {
-  background: var(--color-cta);
+  background: var(--color-success);
   color: #fff;
 }
 
 .btn--primary:hover {
-  background: var(--color-cta-dark);
+  background: #256428;
 }
 
 .btn--secondary {
