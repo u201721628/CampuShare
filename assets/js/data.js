@@ -50,7 +50,30 @@
     { id: "m17", title: "Física Serway Vol. 2", course: "Física II", code: "FI102", faculty: "Ingeniería", category: "Libros", campus: "San Isidro", point: "Biblioteca – Sede San Isidro", status: "on-loan", modality: "loan", condition: "Buen estado", ownerId: "u2", maxDays: 60, until: "18/12/2026", description: "Segundo tomo, tapa dura." },
     { id: "m12", title: "Juego de compases", course: "Dibujo Técnico", code: "AR120", faculty: "Arquitectura", category: "Dibujo", campus: "Monterrico", point: "Biblioteca – Sede Monterrico", status: "available", modality: "exchange", condition: "Buen estado", ownerId: "u7", maxDays: 0, wanted: "Escalímetro", until: "10/12/2026", description: "Juego de compases metálicos con estuche. Lo cambio por un escalímetro." }
   ];
+   
+  // Material photographs
+  const materialPhotos = {
+    m1: "casio-fx991.jpg",
+    m2: "stewart-7.jpg",
+    m3: "ejercicios-calculo.jpg",
+    m5: "formulario-derivadas.jpg",
+    m6: "serway-1.jpg",
+    m7: "kit-diseccion.jpg",
+    m8: "escalimetro-escuadras.jpg",
+    m9: "bata-laboratorio.jpg",
+    m10: "lentes-seguridad.jpg",
+    m11: "triola.jpg",
+    m12: "compases-linex.jpg"
+  };
 
+  materials.forEach(function (material) {
+    if (materialPhotos[material.id]) {
+      material.photo =
+        "assets/img/materiales/" +
+        materialPhotos[material.id];
+    }
+  });
+   
   // Safe, signposted delivery points by campus (HU016)
   const safePoints = {
     Monterrico: ["Biblioteca – Sede Monterrico", "Cafetería – Pabellón C", "Hall del Pabellón A"],
