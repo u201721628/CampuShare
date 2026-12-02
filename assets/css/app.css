@@ -1191,10 +1191,22 @@
   stroke-width: 1.4;
 }
 
+.detail__photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
 .detail__photo img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  padding: 10px;
+  box-sizing: border-box;
 }
 
 .detail__thumbs {
@@ -2907,4 +2919,8 @@
   object-position: center;
   padding: 4px;
   box-sizing: border-box;
+}
+
+.detail__thumbs {
+  display: none;
 }
