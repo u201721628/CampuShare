@@ -56,6 +56,7 @@
     m1: "casio-fx991.jpg",
     m2: "stewart-7.jpg",
     m3: "ejercicios-calculo.jpg",
+    m4: "ti84.jpg",
     m5: "formulario-derivadas.jpg",
     m6: "serway-1.jpg",
     m7: "kit-diseccion.jpg",
@@ -63,8 +64,14 @@
     m9: "bata-laboratorio.jpg",
     m10: "lentes-seguridad.jpg",
     m11: "triola.jpg",
-    m12: "compases-linex.jpg"
+    m12: "compases-linex.jpg",
+    m13: "stewart-8.jpg",
+    m14: "escalimetro.jpg",
+    m15: "chang.jpg",
+    m16: "casio-fx570.jpg",
+    m17: "serway-2.jpg"
   };
+
 
   materials.forEach(function (material) {
     if (materialPhotos[material.id]) {
