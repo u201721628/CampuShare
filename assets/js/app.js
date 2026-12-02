@@ -177,8 +177,8 @@
       { id: "d4", materialId: "m17", role: "borrower", otherId: "u2", status: "on-loan", point: "Biblioteca – Sede San Isidro", slot: "Mar 18:00–19:00", deliveredAt: addDays(NOW, -12), dueDate: addDays(NOW, 18) }
     ],
     history: [
-      { id: "h1", title: "Juego de reglas técnicas", role: "lender", otherId: "u6", closedAt: addDays(NOW, -20), rating: 5, condition: "Buen estado" },
-      { id: "h2", title: "Atlas de anatomía Netter", role: "borrower", otherId: "u3", closedAt: addDays(NOW, -45), rating: 5, condition: "Buen estado" }
+      { id: "h1", title: "Juego de reglas técnicas", role: "lender", otherId: "u6", closedAt: addDays(NOW, -20), rating: 5, condition: "Buen estado", photo: "assets/img/materiales/reglas-tecnicas.jpg" },
+      { id: "h2", title: "Atlas de anatomía Netter", role: "borrower", otherId: "u3", closedAt: addDays(NOW, -45), rating: 5, condition: "Buen estado", photo: "assets/img/materiales/netter.jpg" }
     ],
     conversations: [
       { id: "c1", userId: "u1", materialId: "m16", unread: 2, messages: [
@@ -1162,7 +1162,7 @@
   function renderHistory() {
     $("#history-list").innerHTML = state.history.map(function (h) {
       const other = users[h.otherId];
-      return '<li class="deal"><span class="deal__thumb">' + icon("book") + "</span>" +
+      return '<li class="deal">' + dealThumb(h) +
         '<div class="deal__body"><h3 class="deal__title">' + escapeHtml(h.title) + ' <span class="badge badge--mute">Cerrado</span></h3>' +
         '<p class="deal__meta">' + (h.role === "lender" ? "Prestado a " : "Recibido de ") + escapeHtml(other.name) + " · cerrado el " + formatDate(h.closedAt) + " · " + escapeHtml(h.condition) + "</p>" +
         '<p class="deal__status deal__status--ok">' + icon("star") + (h.rating ? "Calificaste con " + h.rating + " de 5" : "Sin calificar") + "</p></div></li>";
@@ -1358,7 +1358,7 @@
       item.condition = "Con desgaste";
     }
     state.deals = state.deals.filter(function (d) { return d !== deal; });
-    const historyEntry = { id: uid("h"), title: item.title, role: "lender", otherId: deal.otherId, closedAt: new Date(), rating: 0, condition: damaged ? "Con daños reportados" : "Buen estado" };
+    const historyEntry = { id: uid("h"), title: item.title, role: "lender", otherId: deal.otherId, closedAt: new Date(), rating: 0, condition: damaged ? "Con daños reportados" : "Buen estado", photo: item.photo };
     state.history.unshift(historyEntry);
     item.status = "available";
     other.deals += 1;
