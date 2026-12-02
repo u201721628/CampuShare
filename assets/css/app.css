@@ -507,7 +507,7 @@
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.5;
-  color: var(--color-error);
+  color: #A72525;
 }
 
 .login-form__row {
