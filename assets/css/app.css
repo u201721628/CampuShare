@@ -2661,9 +2661,11 @@
   }
 
   .results__grid .material-card__media {
-    width: 6.5rem;
-    aspect-ratio: auto;
-    flex-shrink: 0;
+  width: 6.5rem;
+  height: auto;
+  min-height: 120px;
+  aspect-ratio: auto;
+  flex-shrink: 0;
   }
 
   .results__grid .material-card__media .icon {
